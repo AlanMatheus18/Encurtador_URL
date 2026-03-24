@@ -7,9 +7,11 @@ const Home = () => {
             <div className="bg-[url('https://i.imgur.com/LyhJNd9.png')] bg-cover bg-center min-h-screen">
                 <Header />
                 <main>
-                    <Hero/>
+                    <Hero />
                 </main >
-
+                <footer>
+                    
+                </footer>
             </div>
         </>
     )

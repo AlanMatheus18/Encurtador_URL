@@ -15,7 +15,7 @@ const Header = () => {
                     <li><a href="">Preços</a></li>
                 </div>
                 <div className="btns">
-                        <Btn/>
+                        <Btn texto="Login"/>
                 </div>
             </nav>
             <div className='border-t border-amber-50 h-px opacity-40'></div>

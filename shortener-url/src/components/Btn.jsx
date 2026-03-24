@@ -1,10 +1,10 @@
 import React from 'react'
 
-const Btn = () => {
+const Btn = ({texto}) => {
     return (
         <>
-            <button className='text-amber-50  bg-gradient-to-b from-cyan-400 to-blue-500 hover:shadow-xl rounded-xl h-9 w-20'>
-                Login
+            <button className='text-amber-50  bg-gradient-to-b from-cyan-400 to-blue-500 hover:shadow-xl rounded-xl h-12 px-4 whitespace-nowrap'>
+                {texto}
             </button>
         </>
     )

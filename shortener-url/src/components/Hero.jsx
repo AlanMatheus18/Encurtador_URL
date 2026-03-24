@@ -1,5 +1,7 @@
 import React from 'react'
 import InputUrl from './InputUrl'
+import Btn from './Btn'
+import Result from './Result'
 const Hero = () => {
     return (
         <>
@@ -12,9 +14,11 @@ const Hero = () => {
                 </p>
 
                 <div className='flex flex-col bg-white p-6 rounded-lg shadow-lg w-full max-w-2xl'>
-                    <div className="">
+                    <div className=" flex gap-2">
                         <InputUrl/>
+                        <Btn texto="Encurtar URL"/>
                     </div>
+                    <Result url="https://encurta.ai/abc123" />
                 </div>
             </section>
 
